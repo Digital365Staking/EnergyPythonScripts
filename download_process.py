@@ -1,3 +1,8 @@
+#bash
+# yt-dlp "https://www.youtube.com/watch?v=VIDEO_ID"
+# yt-dlp -x --audio-format mp3 "https://www.youtube.com/watch?v=VIDEO_ID"
+# https://www.youtube.com/playlist?list=PLuDzz4eZF3UPY4y9ony-6bLVO5xk8fjTI
+
 import yt_dlp
 import os
 
